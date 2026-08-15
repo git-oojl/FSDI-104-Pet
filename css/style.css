@@ -1,0 +1,22 @@
+/*105 CSS Selectors*/
+/*All the elements*/
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* By HTML Element */
+h1, p {
+    color: fuchsia;
+}
+
+/* By Class Element */
+.text {
+    font-size: 80px;
+}
+
+/* By Id */
+#saveButton {
+    background-color: greenyellow;
+}
+
+/* jQuery syntax: $(selector.action() */
