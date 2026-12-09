@@ -5,36 +5,109 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pets Inc</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
 
-<!--Bootstrap Nav Bar -->    
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">Pets Inc</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link active" href="index.html">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="registration.html">Register</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="services.html">Pricing & Services</a>
-        </li>
-      </ul>
+<!-- Bootstrap Nav Bar -->
+<nav class="navbar navbar-expand-lg main-nav">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Pets Inc</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="registration.html">Register</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">Pricing & Services</a>
+                </li>
+            </ul>
+        </div>
     </div>
-  </div>
 </nav>
 
-    <h1>About Us</h1>
-    <p id="salonInfo"></p>
+<main class="container my-5">
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-    <script src="./js/salon.js"></script>
+    <!-- About us -->
+    <section class="m-5">
+        <div class="row align-items-center g-4 home-intro">
+            <div class="col-md-6">
+                <p class="section-label">Pet salon and grooming care</p>
+                <h1>About Us</h1>
+                <p id="salonInfo"></p>
+                <a class="btn btn-brown mt-3" href="registration.html">Register Your Pet</a>
+            </div>
+
+            <div class="col-md-6">
+                <img class="img-fluid rounded shadow-sm" src="./img/cat-pet-armchair.jpg" alt="Relaxed pet sitting on a chair">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services preview -->
+    <section class="m-5">
+        <h2 class="text-center mb-4">Popular Services</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/istockphoto-1386206447-1024x1024_webp.png" class="card-img-top service-img" alt="Pet grooming service">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Full Grooming</h3>
+                        <p class="card-text">Bath, brushing and trim for pets that need a complete clean up.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/istockphoto-1311222244-1024x1024_webp.png" class="card-img-top service-img" alt="Pet bath service">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Bath</h3>
+                        <p class="card-text">A simple bath service to help pets stay fresh, clean and comfortable.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="./img/istockphoto-1516371597-1024x1024_webp.png" class="card-img-top service-img" alt="Pet nail trim service">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Nail Trim</h3>
+                        <p class="card-text">Quick nail care for pets that need basic paw maintenance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extra info -->
+    <section class="m-5">
+        <div class="row align-items-center g-4">
+            <div class="col-md-6">
+                <img class="img-fluid rounded shadow-sm" src="./img/istockphoto-2218027604-1024x1024_webp.png" alt="Pet care professional with a pet">
+            </div>
+
+            <div class="col-md-6">
+                <h2>Why owners choose Pets Inc</h2>
+                <ul class="care-list">
+                    <li>Easy registration process</li>
+                    <li>Basic grooming services</li>
+                    <li>Friendly staff</li>
+                    <li>Clean pet care space</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="./js/salon.js"></script>
 </body>
 </html>

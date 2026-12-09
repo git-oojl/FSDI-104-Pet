@@ -1,22 +1,67 @@
-/*105 CSS Selectors*/
-/*All the elements*/
-* {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+/* Global */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f8f3ee;
+    color: #2b2b2b;
 }
 
-/* By HTML Element */
-h1, p {
-    color: fuchsia;
+h1,
+h2,
+h3{
+    color: #5c3b2e;
 }
 
-/* By Class Element */
-.text {
-    font-size: 80px;
+/* Navigation */
+.main-nav{
+    background-color: #d9b89c;
 }
 
-/* By Id */
-#saveButton {
-    background-color: greenyellow;
+.main-nav .nav-link,
+.main-nav .navbar-brand{
+    color: #2b2b2b;
 }
 
-/* jQuery syntax: $(selector.action() */
+.main-nav .nav-link.active,
+.main-nav .nav-link:hover{
+    color: white;
+}
+
+/* Buttons */
+.btn-brown{
+    background-color: #8b5a3c;
+    color: white;
+}
+
+.btn-brown:hover{
+    background-color: #73472d;
+    color: white;
+}
+
+/* Home page */
+.section-label{
+    color: #8b5a3c;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.intro-text{
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+#salonInfo{
+    max-width: 850px;
+}
+
+.home-intro{
+    min-height: 350px;
+}
+
+.service-img{
+    height: 240px;
+    object-fit: cover;
+}
+
+.care-list li{
+    margin-bottom: 10px;
+}

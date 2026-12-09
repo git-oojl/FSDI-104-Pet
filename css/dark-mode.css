@@ -1,0 +1,23 @@
+/* Light mode */
+
+:root{
+    --background-color: #fbfcfe;
+    --accent-color: #620724;
+}
+
+/* Dark mode */
+.dark-mode{
+    --background-color: #23345a;
+    --accent-color: #45adff;
+}
+
+/* Using these variables */
+
+body {
+    background-color: var(--background-color);
+    transition; background-color: 0.9s;
+}
+
+h1 {
+    color: var(--accent-color)
+}

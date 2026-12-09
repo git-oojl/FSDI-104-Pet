@@ -2,11 +2,11 @@ let salon = {
     name: "Pets Inc",
     hours: {
         open: "9:00 AM",
-        close: "8:00 PM"
+        close: "10:00 PM"
     },
-    phone: "111-555-1234",
+    phone: "664-555-1234",
     address: {
-        street: "123 X Alley",
+        street: "234 X Alley",
         city: "Tijuana",
         state: "BC",
         zip: "22123"

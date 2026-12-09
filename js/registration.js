@@ -36,19 +36,33 @@ let pet4 = new Pet("Max", 2, "Poodle", "Male", "Bath");
 let pet5 = new Pet("Luna", 4, "Beagle", "Female", "Nail Trim");
 let pet6 = new Pet("Buddy", 6, "Labrador", "Male", "Full Grooming");
 
+// Display one pet as a row in the table
+function displayRow(pet) {
+    let petTableBody = document.getElementById("petTableBody");
+
+    let row = document.createElement("tr");
+
+    row.innerHTML = `<td>${pet.name}</td>
+        <td>${pet.age}</td>
+        <td>${pet.breed}</td>
+        <td>${pet.gender}</td>
+        <td>${pet.service}</td>
+        <td><button class="btn btn-danger delete-btn">Delete</button></td>`;
+
+    // Delete functionality
+    row.querySelector(".delete-btn").addEventListener("click", function() {
+        row.remove();
+    });
+
+    petTableBody.appendChild(row);
+}
+
 // Display the starting pets in the table
 function displayPets() {
-    let petTableBody = document.getElementById("petTableBody");
     let pets = [pet1, pet2, pet3, pet4, pet5, pet6];
 
     for (let i = 0; i < pets.length; i++) {
-        petTableBody.innerHTML += `<tr>
-            <td>${pets[i].name}</td>
-            <td>${pets[i].age}</td>
-            <td>${pets[i].breed}</td>
-            <td>${pets[i].gender}</td>
-            <td>${pets[i].service}</td>
-        </tr>`;
+        displayRow(pets[i]);
     }
 }
 
@@ -63,23 +77,21 @@ function registerPet(event) {
     let gender = document.getElementById("petGender").value;
     let service = document.getElementById("petService").value;
 
+    // Basic validation
+    if (name === "" || age === "" || breed === "" || gender === "" || service === "") {
+        alert("Please complete all fields.");
+        return;
+    }
+
     // Create a new pet using the constructor and print it in the console
     let pet = new Pet(name, age, breed, gender, service);
     console.log(pet);
 
-    // Add the new pet to the table
-    let petTableBody = document.getElementById("petTableBody");
-
-    petTableBody.innerHTML += `<tr>
-        <td>${pet.name}</td>
-        <td>${pet.age}</td>
-        <td>${pet.breed}</td>
-        <td>${pet.gender}</td>
-        <td>${pet.service}</td>
-    </tr>`;
+    // Display the new pet in the table
+    displayRow(pet);
 
     // Clear the form
-    petForm.reset();
+    document.getElementById("petForm").reset();
 }
 
 displayPets();

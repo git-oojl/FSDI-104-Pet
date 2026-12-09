@@ -5,33 +5,73 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pets Inc - Services</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/dark-mode.css">
 </head>
 <body>
-<!--Bootstrap Nav Bar -->    
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">Pets Inc</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link" href="index.html">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="registration.html">Register</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active" href="services.html">Pricing & Services</a>
-        </li>
-      </ul>
+
+<!-- Bootstrap Nav Bar -->
+<nav class="navbar navbar-expand-lg main-nav">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Pets Inc</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="registration.html">Register</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="services.html">Pricing & Services</a>
+                </li>
+            </ul>
+        </div>
     </div>
-  </div>
 </nav>
 
-    <h1>Services</h1>
+<section class="m-3 d-flex justify-content-end">
+    <button id="changeMode" class="btn btn-light">Change Mode</button>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</section>
+
+<main class="container my-5">
+    <section class="m-5">
+        <h1>Services</h1>
+
+        <form id="servicesForm" class="border p-4 mt-4 bg-light rounded shadow-sm">
+            <div class="mb-4">
+                <label for="serviceName" class="form-label">Service</label>
+                <input id="serviceName" class="form-control" type="text" placeholder="Bath">
+            </div>
+
+            <div class="mb-4">
+                <label for="serviceDescription" class="form-label">Description</label>
+                <input id="serviceDescription" class="form-control" type="text" placeholder="Includes shampoo...">
+            </div>
+
+            <div class="mb-4">
+                <label for="servicePrice" class="form-label">Price</label>
+                <input id="servicePrice" class="form-control" type="number" step="any" placeholder="10.00">
+            </div>
+
+            <div class="d-flex justify-content-end gap-3">
+                <button class="btn btn-brown" type="submit">Register</button>
+                <button class="btn btn-secondary" type="reset">Reset</button>
+            </div>
+        </form>
+    </section>
+</main>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-4.0.0.js" integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<!-- Services JavaScript -->
+<script src="./js/services.js"></script>
 </body>
 </html>
